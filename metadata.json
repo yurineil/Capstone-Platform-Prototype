@@ -1,0 +1,5 @@
+{
+  "name": "Copy of ACCS Digital Twin",
+  "description": "A digital control interface and simulation for the Automated Cabbage Classifier & Sorter (ACCS) platform, powered by Gemini 2.5 Flash for intelligent quality control.",
+  "requestFramePermissions": []
+}
